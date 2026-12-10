@@ -12,7 +12,7 @@ public class postalCodeJson
         request.setMethod('GET');
         
         HttpResponse response = p.send(request);
-        //Desirialz JSON data
+        //Deserializing JSON data
         String body = response.getBody();
         System.JSONParser jp = JSON.createParser(body);
         while(jp.nextToken() !=null)
